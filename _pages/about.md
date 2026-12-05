@@ -31,7 +31,7 @@ I have broad research interests in **Computer Vision** and **Vision-Language Mod
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
 # 📚 Selected Projects
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026.12</div><img src='/images/Project/Visual_Belief.png' alt="sym" width="90%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="scroll-thumb-wrap"><div class="badge">2026.12</div><div class="scroll-thumb"><div class="scroll-thumb-track"><img src='/images/Project/Visual_Belief_compare.png' alt="Comparison with spatial fine-tuning strategies"><img src='/images/Project/Visual_Belief_method.png' alt="Method overview"><img src='/images/Project/Visual_Belief_compare.png' alt="" aria-hidden="true"></div></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**View-Predictive Visual Beliefs Elicit Spatial Capabilities in VLMs**](https://dishengll.github.io/Visual_Belief/)
