@@ -30,11 +30,22 @@ I have broad research interests in **Computer Vision** and **Vision-Language Mod
 <!-- # 🔥 News
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
-# 📚 Selected Publications 
+# 📚 Selected Projects
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026.12</div><img src='/images/Project/Visual_Belief.png' alt="sym" width="90%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**View-Predictive Visual Beliefs Elicit Spatial Capabilities in VLMs**](https://dishengll.github.io/Visual_Belief/)
+
+**Disheng Liu**, Tuo Liang, Yanyan Zhang, Yiren Lu, Yunlai Zhou, Yu Yin; [**Website**](https://dishengll.github.io/Visual_Belief/); Paper and code coming soon
+
+- Rather than fine-tuning a VLM or adding geometric inputs, we train only a plug-in between its frozen vision encoder and frozen LLM. The plug-in learns a visual belief by predicting how visual tokens change under camera shifts, and improves four Qwen backbones by 9.4–14.3 points on average across seven spatial benchmarks from a single RGB image.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">2025.10</div><img src='/images/Project/Spatial_VLM.png' alt="sym" width="90%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**Spatial Intelligence in Vision-Language Models: A Comprehensive Survey**](https://www.techrxiv.org/users/992599/articles/1354538/master/file/data/Spatial_VLM_Survey_Techrxiv/Spatial_VLM_Survey_Techrxiv.pdf?inline=true#scrollbar=1&toolbar=1&statusbar=1&navpanes=1#)
+[**Spatial Intelligence in Vision-Language Models: A Comprehensive Survey**](https://link.springer.com/article/10.1007/s10462-026-11671-x)
 
 **Disheng Liu**, Tuo Liang, Zhe Hu, Jierui Peng, Yiren Lu, Yi Xu, Yun Fu, Yu Yin;
 [**Website**](https://dishengll.github.io/Awesome-Spatial-VLMs/); [**GitHub**](https://github.com/vulab-AI/Awesome-Spatial-VLMs) 
@@ -89,7 +100,7 @@ I have broad research interests in **Computer Vision** and **Vision-Language Mod
 # 📝 Servicing 
 Reviewer for
 
-ICLR'26, CVPR'26, NeurIPS'26, ACL
+ICLR'26, CVPR'26, NeurIPS'26, ACL, AAAI
 
 Invited Talk
 
@@ -109,7 +120,7 @@ Teaching Assistant
 - **2026** — [Structured 3D Latents Are Surprisingly Powerful: Unleashing Generalizable Style with 2D Diffusion](https://arxiv.org/abs/2605.04412)
 - **2026** — [GSMem: 3D Gaussian Splatting as Persistent Spatial Memory for Zero-Shot Embodied Exploration and Reasoning](https://arxiv.org/abs/2603.19137)
 - **2026** — [When 'YES' Meets 'BUT': Can Large Models Comprehend Contradictory Humor Through Comparative Reasoning?](https://arxiv.org/abs/2503.23137), *IEEE TPAMI*
-- **2025** — [Spatial Intelligence in Vision-Language Models: A Comprehensive Survey](https://doi.org/10.36227/techrxiv.176231405.57942913/v2)
+- **2025** — [Spatial Intelligence in Vision-Language Models: A Comprehensive Survey](https://link.springer.com/article/10.1007/s10462-026-11671-x)
 - **2025** — [Counterfactual Visual Explanation via Causally-Guided Adversarial Steering](https://arxiv.org/abs/2507.09881)
 - **2025** — [BARD-GS: Blur-Aware Reconstruction of Dynamic Scenes via Gaussian Splatting](https://arxiv.org/abs/2503.15835), *CVPR 2025*
 - **2025** — [CAUSAL3D: A Comprehensive Benchmark for Causal Learning from Visual Data](https://arxiv.org/abs/2503.04852)
