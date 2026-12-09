@@ -48,7 +48,7 @@ I have broad research interests in **Computer Vision** and **Vision-Language Mod
 [**Spatial Intelligence in Vision-Language Models: A Comprehensive Survey**](https://link.springer.com/article/10.1007/s10462-026-11671-x)
 
 **Disheng Liu**, Tuo Liang, Zhe Hu, Jierui Peng, Yiren Lu, Yi Xu, Yun Fu, Yu Yin;
-[**Website**](https://dishengll.github.io/Awesome-Spatial-VLMs/); [**GitHub**](https://github.com/vulab-AI/Awesome-Spatial-VLMs) 
+[**Website**](https://vulab-ai.com/projects/awesome-spatial-vlms/); [**GitHub**](https://github.com/vulab-AI/Awesome-Spatial-VLMs) 
 <img src="https://img.shields.io/github/stars/vulab-AI/Awesome-Spatial-VLMs" align="absmiddle">
 
 - Vision-Language Models (VLMs) have achieved great success but still lack spatial intelligence, and this survey provides the first unified overview of recent advances, taxonomies, and evaluations toward building spatially intelligent AI.
