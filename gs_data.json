@@ -19,7 +19,7 @@
   ],
   "email_domain": "@case.edu",
   "homepage": "https://dishengll.github.io/",
-  "citedby": 467,
+  "citedby": 470,
   "publications": {
     "xlIBwREAAAAJ:u-x6o8ySG0sC": {
       "container_type": "Publication",
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:u-x6o8ySG0sC",
-      "num_citations": 351,
+      "num_citations": 352,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15828615755176313998,10119804763351739954",
       "cites_id": [
         "15828615755176313998",
@@ -98,7 +98,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:ufrVoPGSRksC",
-      "num_citations": 10,
+      "num_citations": 11,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4451597311891947813",
       "cites_id": [
         "4451597311891947813"
@@ -217,6 +217,23 @@
         "17780065000840548262"
       ]
     },
+    "xlIBwREAAAAJ:Se3iqnhoufwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Post-Generation Curation of Synthetic Images via Homogeneous-Heterogeneous Splitting",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2607.02637, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "xlIBwREAAAAJ:Se3iqnhoufwC",
+      "num_citations": 1,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13665207557301695822,2812368330089062207",
+      "cites_id": [
+        "13665207557301695822",
+        "2812368330089062207"
+      ]
+    },
     "xlIBwREAAAAJ:KlAtU1dfN6UC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -239,18 +256,6 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:MXK_kJrjxJIC",
-      "num_citations": 0
-    },
-    "xlIBwREAAAAJ:Se3iqnhoufwC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Post-Generation Curation of Synthetic Images via Homogeneous-Heterogeneous Splitting",
-        "pub_year": "2026",
-        "citation": "arXiv preprint arXiv:2607.02637, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "xlIBwREAAAAJ:Se3iqnhoufwC",
       "num_citations": 0
     },
     "xlIBwREAAAAJ:_FxGoFyzp5QC": {
@@ -278,7 +283,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 466,
+  "citedby5y": 469,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 5,
@@ -286,8 +291,8 @@
   "cites_per_year": {
     "2023": 4,
     "2024": 56,
-    "2025": 166,
-    "2026": 236
+    "2025": 164,
+    "2026": 241
   },
-  "updated": "2026-12-11T09:00:05Z"
+  "updated": "2026-12-12T09:00:06Z"
 }
