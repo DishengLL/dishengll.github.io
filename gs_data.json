@@ -19,7 +19,7 @@
   ],
   "email_domain": "@case.edu",
   "homepage": "https://dishengll.github.io/",
-  "citedby": 470,
+  "citedby": 472,
   "publications": {
     "xlIBwREAAAAJ:u-x6o8ySG0sC": {
       "container_type": "Publication",
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:u-x6o8ySG0sC",
-      "num_citations": 352,
+      "num_citations": 354,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15828615755176313998,10119804763351739954",
       "cites_id": [
         "15828615755176313998",
@@ -283,7 +283,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 469,
+  "citedby5y": 471,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 5,
@@ -292,7 +292,7 @@
     "2023": 4,
     "2024": 56,
     "2025": 164,
-    "2026": 241
+    "2026": 242
   },
-  "updated": "2026-12-13T09:00:06Z"
+  "updated": "2026-12-14T09:00:06Z"
 }
