@@ -19,7 +19,7 @@
   ],
   "email_domain": "@case.edu",
   "homepage": "https://dishengll.github.io/",
-  "citedby": 474,
+  "citedby": 478,
   "publications": {
     "xlIBwREAAAAJ:u-x6o8ySG0sC": {
       "container_type": "Publication",
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:u-x6o8ySG0sC",
-      "num_citations": 357,
+      "num_citations": 358,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15828615755176313998,10119804763351739954",
       "cites_id": [
         "15828615755176313998",
@@ -64,7 +64,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:u5HHmVD_uO8C",
-      "num_citations": 20,
+      "num_citations": 21,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5530442389613500539",
       "cites_id": [
         "5530442389613500539"
@@ -146,7 +146,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:5nxA0vEk-isC",
-      "num_citations": 5,
+      "num_citations": 6,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13677069629314964031",
       "cites_id": [
         "13677069629314964031"
@@ -168,6 +168,22 @@
         "722874631654972798"
       ]
     },
+    "xlIBwREAAAAJ:3fE2CSJIrl8C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Correcting WHERE, Preserving HOW: Compositional Generalization for Vision-Language-Action Models via Referential Guidance",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2609.38616, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "xlIBwREAAAAJ:3fE2CSJIrl8C",
+      "num_citations": 2,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17179178090727431282",
+      "cites_id": [
+        "17179178090727431282"
+      ]
+    },
     "xlIBwREAAAAJ:kNdYIx-mwKoC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -183,22 +199,6 @@
       "cites_id": [
         "4495654012089907016",
         "8646285177262239703"
-      ]
-    },
-    "xlIBwREAAAAJ:3fE2CSJIrl8C": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Correcting WHERE, Preserving HOW: Compositional Generalization for Vision-Language-Action Models via Referential Guidance",
-        "pub_year": "2026",
-        "citation": "arXiv preprint arXiv:2609.38616, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "xlIBwREAAAAJ:3fE2CSJIrl8C",
-      "num_citations": 1,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17179178090727431282",
-      "cites_id": [
-        "17179178090727431282"
       ]
     },
     "xlIBwREAAAAJ:0EnyYjriUFMC": {
@@ -283,7 +283,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 473,
+  "citedby5y": 477,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 5,
@@ -292,7 +292,7 @@
     "2023": 4,
     "2024": 56,
     "2025": 160,
-    "2026": 245
+    "2026": 249
   },
-  "updated": "2026-12-18T09:00:04Z"
+  "updated": "2026-12-19T09:00:06Z"
 }
