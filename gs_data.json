@@ -19,7 +19,7 @@
   ],
   "email_domain": "@case.edu",
   "homepage": "https://dishengll.github.io/",
-  "citedby": 479,
+  "citedby": 483,
   "publications": {
     "xlIBwREAAAAJ:u-x6o8ySG0sC": {
       "container_type": "Publication",
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:u-x6o8ySG0sC",
-      "num_citations": 359,
+      "num_citations": 360,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15828615755176313998,10119804763351739954",
       "cites_id": [
         "15828615755176313998",
@@ -80,7 +80,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:WF5omc3nYNoC",
-      "num_citations": 17,
+      "num_citations": 18,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7698271853126304320,17700550352212067534,13951346787039355953",
       "cites_id": [
         "7698271853126304320",
@@ -120,6 +120,22 @@
         "4233934200802948226"
       ]
     },
+    "xlIBwREAAAAJ:5nxA0vEk-isC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Imagining recovery: Inference-time counterfactual realignment for vision-language-action models",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2608.14822, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "xlIBwREAAAAJ:5nxA0vEk-isC",
+      "num_citations": 7,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13677069629314964031",
+      "cites_id": [
+        "13677069629314964031"
+      ]
+    },
     "xlIBwREAAAAJ:UeHWp8X0CEIC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -136,20 +152,20 @@
         "1752058740287652372"
       ]
     },
-    "xlIBwREAAAAJ:5nxA0vEk-isC": {
+    "xlIBwREAAAAJ:3fE2CSJIrl8C": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
       "bib": {
-        "title": "Imagining recovery: Inference-time counterfactual realignment for vision-language-action models",
+        "title": "Correcting where, preserving how: Compositional generalization for vision-language-action models via referential guidance",
         "pub_year": "2026",
-        "citation": "arXiv preprint arXiv:2608.14822, 2026"
+        "citation": "arXiv preprint arXiv:2609.38616, 2026"
       },
       "filled": false,
-      "author_pub_id": "xlIBwREAAAAJ:5nxA0vEk-isC",
-      "num_citations": 6,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13677069629314964031",
+      "author_pub_id": "xlIBwREAAAAJ:3fE2CSJIrl8C",
+      "num_citations": 3,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17179178090727431282",
       "cites_id": [
-        "13677069629314964031"
+        "17179178090727431282"
       ]
     },
     "xlIBwREAAAAJ:Tyk-4Ss8FVUC": {
@@ -166,22 +182,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=722874631654972798",
       "cites_id": [
         "722874631654972798"
-      ]
-    },
-    "xlIBwREAAAAJ:3fE2CSJIrl8C": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Correcting WHERE, Preserving HOW: Compositional Generalization for Vision-Language-Action Models via Referential Guidance",
-        "pub_year": "2026",
-        "citation": "arXiv preprint arXiv:2609.38616, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "xlIBwREAAAAJ:3fE2CSJIrl8C",
-      "num_citations": 2,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17179178090727431282",
-      "cites_id": [
-        "17179178090727431282"
       ]
     },
     "xlIBwREAAAAJ:kNdYIx-mwKoC": {
@@ -283,7 +283,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 478,
+  "citedby5y": 482,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 5,
@@ -291,8 +291,8 @@
   "cites_per_year": {
     "2023": 4,
     "2024": 56,
-    "2025": 160,
-    "2026": 249
+    "2025": 159,
+    "2026": 252
   },
-  "updated": "2026-12-24T09:00:06Z"
+  "updated": "2026-12-25T09:00:06Z"
 }
