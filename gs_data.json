@@ -19,7 +19,7 @@
   ],
   "email_domain": "@case.edu",
   "homepage": "https://dishengll.github.io/",
-  "citedby": 483,
+  "citedby": 485,
   "publications": {
     "xlIBwREAAAAJ:u-x6o8ySG0sC": {
       "container_type": "Publication",
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:u-x6o8ySG0sC",
-      "num_citations": 360,
+      "num_citations": 362,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15828615755176313998,10119804763351739954",
       "cites_id": [
         "15828615755176313998",
@@ -48,7 +48,7 @@
       },
       "filled": false,
       "author_pub_id": "xlIBwREAAAAJ:qjMakFHDy7sC",
-      "num_citations": 42,
+      "num_citations": 43,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17930244082616429228",
       "cites_id": [
         "17930244082616429228"
@@ -184,23 +184,6 @@
         "722874631654972798"
       ]
     },
-    "xlIBwREAAAAJ:kNdYIx-mwKoC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Filling the Unseen: Holistic Scene Extrapolation via 3D Gaussian Splatting",
-        "pub_year": "2026",
-        "citation": "Proceedings of the 34th ACM International Conference on Multimedia, 16104-16112, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "xlIBwREAAAAJ:kNdYIx-mwKoC",
-      "num_citations": 1,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4495654012089907016,8646285177262239703",
-      "cites_id": [
-        "4495654012089907016",
-        "8646285177262239703"
-      ]
-    },
     "xlIBwREAAAAJ:0EnyYjriUFMC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -233,6 +216,18 @@
         "13665207557301695822",
         "2812368330089062207"
       ]
+    },
+    "xlIBwREAAAAJ:kNdYIx-mwKoC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Filling the Unseen: Holistic Scene Extrapolation via 3D Gaussian Splatting",
+        "pub_year": "2026",
+        "citation": "Proceedings of the 34th ACM International Conference on Multimedia, 16104-16112, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "xlIBwREAAAAJ:kNdYIx-mwKoC",
+      "num_citations": 0
     },
     "xlIBwREAAAAJ:KlAtU1dfN6UC": {
       "container_type": "Publication",
@@ -283,7 +278,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 482,
+  "citedby5y": 484,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 5,
@@ -292,7 +287,7 @@
     "2023": 4,
     "2024": 56,
     "2025": 159,
-    "2026": 252
+    "2026": 254
   },
-  "updated": "2026-12-26T09:00:06Z"
+  "updated": "2026-12-27T09:00:07Z"
 }
