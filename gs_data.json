@@ -19,7 +19,7 @@
   ],
   "email_domain": "@case.edu",
   "homepage": "https://dishengll.github.io/",
-  "citedby": 485,
+  "citedby": 486,
   "publications": {
     "xlIBwREAAAAJ:u-x6o8ySG0sC": {
       "container_type": "Publication",
@@ -104,6 +104,22 @@
         "4451597311891947813"
       ]
     },
+    "xlIBwREAAAAJ:5nxA0vEk-isC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Imagining recovery: Inference-time counterfactual realignment for vision-language-action models",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2608.14822, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "xlIBwREAAAAJ:5nxA0vEk-isC",
+      "num_citations": 8,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13677069629314964031",
+      "cites_id": [
+        "13677069629314964031"
+      ]
+    },
     "xlIBwREAAAAJ:2osOgNQ5qMEC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -118,22 +134,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4233934200802948226",
       "cites_id": [
         "4233934200802948226"
-      ]
-    },
-    "xlIBwREAAAAJ:5nxA0vEk-isC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Imagining recovery: Inference-time counterfactual realignment for vision-language-action models",
-        "pub_year": "2026",
-        "citation": "arXiv preprint arXiv:2608.14822, 2026"
-      },
-      "filled": false,
-      "author_pub_id": "xlIBwREAAAAJ:5nxA0vEk-isC",
-      "num_citations": 7,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13677069629314964031",
-      "cites_id": [
-        "13677069629314964031"
       ]
     },
     "xlIBwREAAAAJ:UeHWp8X0CEIC": {
@@ -278,7 +278,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 484,
+  "citedby5y": 485,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 5,
@@ -287,7 +287,7 @@
     "2023": 4,
     "2024": 57,
     "2025": 159,
-    "2026": 252
+    "2026": 251
   },
-  "updated": "2026-12-31T09:00:05Z"
+  "updated": "2027-01-01T09:00:05Z"
 }
